@@ -1,5 +1,7 @@
 # Linea Infissi — Demo
 
+[![Linea Infissi: immagine della vetrina](assets/linea-infissi-cover.webp)](https://linea-infissi-anteprima.light-lark-5639.chatgpt.site/)
+
 Vetrina dimostrativa interattiva per serramentisti, realizzata con [Atelier-Kit](https://github.com/gcomneno/atelier-kit).
 
 **[Apri la demo online](https://linea-infissi-anteprima.light-lark-5639.chatgpt.site/)** · [Release 1.0.0](https://github.com/gcomneno/linea-infissi-demo/releases/tag/v1.0.0)
